@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "edition_id": "2026-12-23-night",
+  "generated_at": "2026-12-23T22:23:28+08:00",
+  "expires_at": "2026-12-24T07:00:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "headline": "今晚最值得关注的是圣诞停火前俄乌袭击、美国芯片出口管制与中方反制，以及中国新能源车渗透率突破七成。",
+  "spoken_text": "晚上好，这是今天的全球要闻。第一，圣诞停火生效前，俄军对基辅、扎波罗热等多地发动大规模导弹和无人机袭击，据美联社报道至少十六人死亡，克里姆林宫称停火协议仍然有效。第二，美国国会通过新的芯片出口管制法案，特朗普表示仍在考虑是否否决，中方称将坚决反制，全球半导体供应链再添不确定性。第三，据路透社报道，以色列对加沙的袭击今天造成至少五人死亡，特朗普表示如哈马斯拒绝解除武装，将支持以色列的军事行动。第四，巴基斯坦称空袭阿富汗境内营地打死十九名武装人员，阿富汗方面则报告平民死伤，双方说法仍需核实。第五，秘鲁暴雨引发泥石流，多辆汽车被冲走，至少三十一人死亡、逾百人受伤，这是当地一周内第二起致命灾害。第六，中国新能源乘用车零售渗透率首次突破百分之七十，全国充电设施也已超过二千六百万个。新闻播报完毕。",
+  "items": [
+    {
+      "id": "ukraine-christmas-ceasefire-strikes",
+      "category": "国际",
+      "importance": 5,
+      "title": "圣诞停火前俄军大规模袭击乌克兰，至少16人死亡",
+      "summary": "据美联社报道，圣诞停火生效前数小时，俄军向基辅、扎波罗热等多地发射数十枚弹道和巡航导弹及二百四十多架攻击无人机，造成至少16人死亡、数十人受伤；俄国防部称打击的是军事工业和能源设施。克里姆林宫称停火协议仍然有效。",
+      "speak": "圣诞停火生效前，俄军对基辅、扎波罗热等多地发动大规模导弹和无人机袭击，据美联社报道至少十六人死亡，克里姆林宫称停火协议仍然有效。",
+      "sources": [
+        {
+          "name": "AP via Reflector",
+          "url": "https://www.reflector.com/news/national/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-16-in-ukraine/article_33120c6d-abba-5cb1-8c29-203dbe10e89a.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "id": "us-chip-export-controls",
+      "category": "科技与经济",
+      "importance": 5,
+      "title": "美国芯片出口管制法案引发中美新一轮交锋",
+      "summary": "美国国会通过加强先进芯片及设备出口管制的法案，特朗普称仍在考虑是否否决；中国商务部表示反对泛化国家安全、长臂管辖，如美方一意孤行将坚决反制。",
+      "speak": "美国国会通过新的芯片出口管制法案，特朗普表示仍在考虑是否否决，中方称将坚决反制，全球半导体供应链再添不确定性。",
+      "sources": [
+        {
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/wm/2026-12-23/doc-inkfcifh0787466.shtml"
+        }
+      ]
+    },
+    {
+      "id": "gaza-strikes-trump",
+      "category": "国际",
+      "importance": 5,
+      "title": "以色列袭击加沙至少五人死亡，特朗普称将支持以方行动",
+      "summary": "据路透社援引加沙卫生部门消息，以色列今天对加沙多地发动袭击造成至少五人死亡；特朗普与以色列总理会晤时表示，如哈马斯拒绝解除武装，他将支持以色列在加沙的军事行动。",
+      "speak": "据路透社报道，以色列对加沙的袭击今天造成至少五人死亡，特朗普表示如哈马斯拒绝解除武装，将支持以色列的军事行动。",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo",
+          "url": "https://yahoo.com/news/world/articles/israeli-strikes-kill-five-people-120913385.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "pakistan-afghanistan-strike",
+      "category": "国际",
+      "importance": 4,
+      "title": "巴基斯坦空袭阿富汗境内目标，双方说法不一",
+      "summary": "巴基斯坦称空袭阿富汗帕克提卡省两处营地，打死十九名武装人员；阿富汗方面报告十二名平民死亡、二十多人受伤，双方说法仍需核实。",
+      "speak": "巴基斯坦称空袭阿富汗境内营地打死十九名武装人员，阿富汗方面则报告平民死伤，双方说法仍需核实。",
+      "sources": [
+        {
+          "name": "新华社 via 人民网",
+          "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856674.html"
+        }
+      ]
+    },
+    {
+      "id": "peru-mudslide",
+      "category": "灾害",
+      "importance": 4,
+      "title": "秘鲁泥石流冲走多辆汽车，至少31人死亡",
+      "summary": "秘鲁东南部普诺地区圣加班镇暴雨引发泥石流，多辆汽车被冲入河中，至少31人死亡、100多人受伤，这是秘鲁一周内第二起致命山体滑坡，当局指强降雨与厄尔尼诺现象有关。",
+      "speak": "秘鲁暴雨引发泥石流，多辆汽车被冲走，至少三十一人死亡、逾百人受伤，这是当地一周内第二起致命灾害。",
+      "sources": [
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261223-10195153"
+        }
+      ]
+    },
+    {
+      "id": "china-nev-penetration",
+      "category": "新能源汽车",
+      "importance": 3,
+      "title": "中国新能源乘用车零售渗透率突破70%，充电设施超2600万个",
+      "summary": "国家统计局数据显示，十一月中国新能源乘用车零售渗透率首次突破百分之七十；国家能源局披露，截至十一月底全国电动汽车充电基础设施达二千六百零六点六万个，同比增长百分之三十四点九。",
+      "speak": "中国新能源乘用车零售渗透率首次突破百分之七十，全国充电设施也已超过二千六百万个。",
+      "sources": [
+        {
+          "name": "人民日报 via 人民网",
+          "url": "https://finance.people.com.cn/n1/2026/1223/c1004-40856031.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "AP",
+    "Reuters",
+    "Al Jazeera",
+    "新华社",
+    "人民网",
+    "联合早报",
+    "国家统计局",
+    "国家能源局"
+  ]
+}
