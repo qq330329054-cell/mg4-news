@@ -1,152 +1,132 @@
 {
   "schema": 1,
-  "edition_id": "2026-12-24-morning",
-  "generated_at": "2026-12-24T07:58:48+08:00",
-  "expires_at": "2026-12-24T17:00:00+08:00",
+  "edition_id": "2026-12-24-evening",
+  "generated_at": "2026-12-24T16:57:53+08:00",
+  "expires_at": "2026-12-25T08:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "headline": "今早最值得关注的是俄乌圣诞停火生效、中美贸易休战延长六个月，以及巴士拉油轮遭袭和秘鲁泥石流死亡人数上升。",
-  "spoken_text": "早上好，这是今天的全球要闻。第一，俄乌四十八小时圣诞停火已经生效，双方都表示会遵守。停火前的大规模袭击，据报道造成至少十七人死亡。泽连斯基提议把停火延长到一月八日之后，但怀疑俄方会同意。第二，中美同意把贸易休战再延长六个月，到明年七月十日。美方说，这能避免对经济造成不必要的扰动；不过芯片出口管制法案，仍等特朗普决定。第三，伊拉克巴士拉港附近，三艘油轮遭无人机袭击受损，暂时没有伤亡报告。出口是否中断，伊拉克安全官员和石油部说法不一。第四，秘鲁南部泥石流的死亡人数，已经升到至少五十四人，还有六十人失踪。强降雨与厄尔尼诺有关，预计一月达到峰值。第五，联合国大会批准波拉德担任代理秘书长，任期两个月。她将成为联合国历史上，第一位女性掌门人。第六，SpaceX星舰首次在同一次任务里，回收了助推器和上层飞船。这是轨道级火箭首次完整回收，下一步要验证复飞。第七，乌拉圭宣布，明年一月一日起，中国公民旅游或商务短期入境可以免签，最长停留九十天，还可申请延长九十天。新闻播报完毕。",
+  "headline": "今晚最值得关注的是中美贸易休战延长六个月、俄乌圣诞停火生效并启动美国监测，以及沙特与胡塞武装的导弹无人机交锋。",
+  "spoken_text": "下午好，这是今天的全球要闻。第一，中美贸易休战再延长六个月。中国商务部今天确认，相关安排将延至二零二七年七月十日。美国财长贝森特说，这能避免给经济带来不必要的干扰。第二，俄乌四十八小时圣诞停火已经生效，计划持续到十二月二十六日。乌克兰官员说，美国已启动监测机制，俄乌双方代表都参与其中。第三，沙特方面说，拦截了胡塞武装一枚弹道导弹和四架无人机，碎片没有造成伤亡。胡塞武装则称袭击了沙特多处能源设施，相关说法仍待独立核实。第四，秘鲁泥石流的死亡人数升至六十一人，仍有六十人失踪。灾害冲毁约两公里公路和十九栋房屋，搜救还在继续。第五，联合国大会批准波拉德出任代理秘书长，任期从明年一月一日到二月二十八日。她将成为联合国八十一年来首位女性领导人。第六，国防部长董军今天在北京会见沙特国防大臣哈立德。董军说，中方将继续为恢复中东地区和平安宁，发挥建设性作用。新闻播报完毕。",
+  "audio_file": "news.mp3.b64",
+  "audio_encoding": "base64",
+  "audio_edition": "2026-12-24-evening",
+  "audio_generated_at": "2026-12-24T16:59:02+08:00",
+  "audio_bytes": 643119,
   "items": [
     {
-      "id": "ukraine-christmas-truce-begins",
+      "id": "us-china-trade-truce-extension",
+      "category": "经济与国际",
+      "importance": 5,
+      "title": "中美贸易休战再延长六个月至2027年7月10日",
+      "summary": "中国商务部12月24日确认，中美经贸团队经磋商达成共识，同意将相关经贸安排由2027年1月10日延长至2027年7月10日；美国财长贝森特23日已宣布这一六个月延期。据路透社报道，延期期间关税上限安排维持，中国关键矿产供应继续流向美国。",
+      "speak": "中美贸易休战再延长六个月。中国商务部今天确认，相关安排将延至二零二七年七月十日。美国财长贝森特说，这能避免给经济带来不必要的干扰。",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612240142.aspx"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-christmas-ceasefire-monitoring",
       "category": "国际",
       "importance": 5,
-      "title": "俄乌四十八小时圣诞停火生效，乌方提议延长",
-      "summary": "俄乌首个四十八小时圣诞停火已于莫斯科时间十二月二十四日零时许生效，双方均表示将遵守；停火前俄军大规模袭击据乌方及多家媒体报道造成至少十七人死亡。泽连斯基称乌方愿把停火延长到一月八日之后，但对普京是否同意表示怀疑；新年和东正教圣诞还各有一次四十八小时停火。",
-      "speak": "俄乌四十八小时圣诞停火已经生效，双方都表示会遵守。停火前的大规模袭击，据报道造成至少十七人死亡。泽连斯基提议把停火延长到一月八日之后，但怀疑俄方会同意。",
+      "title": "俄乌圣诞停火生效，美国启动监测机制",
+      "summary": "俄乌四十八小时圣诞停火已于莫斯科时间12月24日零时一分生效，计划持续至12月26日零时一分。据路透社报道，乌克兰谈判代表阿拉哈米亚称，美国已启动停火监测机制，机制设在美国欧洲司令部内，并包括乌克兰和俄罗斯代表。停火生效前，俄军大规模袭击乌克兰多地。",
+      "speak": "俄乌四十八小时圣诞停火已经生效，计划持续到十二月二十六日。乌克兰官员说，美国已启动监测机制，俄乌双方代表都参与其中。",
       "sources": [
         {
-          "name": "Sky News Arabia",
-          "url": "https://www.skynewsarabia.com/amp/world/1913258-%D8%A8%D8%AF%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%85%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%D9%87%D8%A7"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
         },
         {
-          "name": "881903",
-          "url": "https://www.881903.com/news/amp/international/2665831"
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919198"
         }
       ]
     },
     {
-      "id": "us-china-trade-truce-extended",
-      "category": "经济",
+      "id": "houthi-saudi-missile-drones",
+      "category": "国际",
       "importance": 5,
-      "title": "中美贸易休战延长六个月至明年七月十日",
-      "summary": "美国财长贝森特与贸易代表格里尔发表联合声明，宣布中美同意把二零二五年十月在韩国釜山达成的贸易休战延长六个月，至二零二七年七月十日，避免对经济造成不必要扰动；原安排将于一月十日到期。美联社、路透社、CNN与日经均报道此事，此时美国芯片出口管制法案仍待特朗普决定。",
-      "speak": "中美同意把贸易休战再延长六个月，到明年七月十日。美方说，这能避免对经济造成不必要的扰动；不过芯片出口管制法案，仍等特朗普决定。",
+      "title": "沙特称拦截胡塞导弹和无人机，胡塞称袭击能源设施",
+      "summary": "据路透社报道，沙特领导的联军12月24日称，拦截并摧毁一枚飞向沙特东部石油产区的弹道导弹，碎片未造成伤亡；此前还拦截了四架飞向利雅得地区的无人机。胡塞武装则称袭击了利雅得的发电站和炼油厂，以及延布炼油厂的蒸馏塔，相关说法尚未获独立核实。",
+      "speak": "沙特方面说，拦截了胡塞武装一枚弹道导弹和四架无人机，碎片没有造成伤亡。胡塞武装则称袭击了沙特多处能源设施，相关说法仍待独立核实。",
       "sources": [
         {
-          "name": "AP via Reflector",
-          "url": "https://www.reflector.com/news/national/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for/article_4eff14e4-e492-543d-b4e2-4cdcacbce8c8.html"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
         },
         {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce?cid=external-feeds_iluminar_meta"
-        },
-        {
-          "name": "Nikkei Asia",
-          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
+          "name": "TBS News via Reuters",
+          "url": "https://www.tbsnews.net/world/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-1641791"
         }
       ]
     },
     {
-      "id": "iraq-basra-tankers-drone",
-      "category": "能源与国际",
-      "importance": 4,
-      "title": "伊拉克巴士拉附近三艘油轮遭无人机袭击",
-      "summary": "据半岛电视台与路透社报道，十二月二十三日伊拉克南部巴士拉港附近三艘油轮遭无人机袭击受损，未报告人员伤亡，袭击者尚未确认。伊拉克安全官员称当天无法出口石油，但伊拉克石油部随后表示原油和石油产品出口仍在继续，双方说法不一；巴士拉是伊拉克石油出口主要通道。",
-      "speak": "伊拉克巴士拉港附近，三艘油轮遭无人机袭击受损，暂时没有伤亡报告。出口是否中断，伊拉克安全官员和石油部说法不一。",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-        },
-        {
-          "name": "Al Jazeera live",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?update=5272059"
-        }
-      ]
-    },
-    {
-      "id": "peru-landslide-toll-54",
+      "id": "peru-mudslide-toll-61",
       "category": "灾害",
       "importance": 4,
-      "title": "秘鲁泥石流死亡人数升至五十四人，六十人失踪",
-      "summary": "秘鲁南部普诺地区圣加班泥石流的死亡人数升至至少五十四人，另有六十人失踪，救援仍在继续；泥石流冲毁跨洋公路路段并掩埋多辆汽车。地方当局把强降雨与厄尔尼诺现象联系起来，联合国气象机构称本轮厄尔尼诺为有记录以来最强，预计一月达到峰值。",
-      "speak": "秘鲁南部泥石流的死亡人数，已经升到至少五十四人，还有六十人失踪。强降雨与厄尔尼诺有关，预计一月达到峰值。",
+      "title": "秘鲁泥石流死亡人数升至61人，仍有60人失踪",
+      "summary": "据法新社援引秘鲁民防部门报告，秘鲁东南部圣加班地区周一发生的泥石流已确认六十一人死亡、六十人失踪，死亡人数由此前的五十四人上升。灾害冲毁约两公里公路和十九栋房屋，搜救仍在继续，当地降雨与厄尔尼诺现象有关。",
+      "speak": "秘鲁泥石流的死亡人数升至六十一人，仍有六十人失踪。灾害冲毁约两公里公路和十九栋房屋，搜救还在继续。",
       "sources": [
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/world/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino-3017557"
+          "name": "AFP via The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
         },
         {
-          "name": "Vanguard",
-          "url": "https://www.vanguardngr.com/2026/12/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino/"
+          "name": "AFP via ABS-CBN",
+          "url": "https://www.abs-cbn.com/news/world/2026/12/24/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino-1515"
         }
       ]
     },
     {
-      "id": "un-caretaker-secretary-general",
+      "id": "un-interim-secretary-general-pollard",
       "category": "国际",
       "importance": 4,
-      "title": "波拉德任联合国代理秘书长，为首位女性掌门人",
-      "summary": "联合国大会批准圭亚那外交官凯瑟琳·波拉德自二零二七年一月一日至二月二十八日担任代理秘书长，接替任期年底届满的古特雷斯；因安理会十一轮投票仍未选出正式继任者。这是联合国八十一年历史上首次由女性领导，也是六十多年来首次设立代理秘书长。",
-      "speak": "联合国大会批准波拉德担任代理秘书长，任期两个月。她将成为联合国历史上，第一位女性掌门人。",
+      "title": "波拉德将任联合国代理秘书长，为首位女性领导人",
+      "summary": "因安理会未能选出新任秘书长，联合国大会12月23日批准圭亚那籍资深官员凯瑟琳·波拉德出任代理秘书长，任期为2027年1月1日至2月28日。现任秘书长古特雷斯将于12月31日卸任。波拉德将成为联合国成立八十一年来首位女性领导人，但按约定不能竞逐正式秘书长职位。",
+      "speak": "联合国大会批准波拉德出任代理秘书长，任期从明年一月一日到二月二十八日。她将成为联合国八十一年来首位女性领导人。",
       "sources": [
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169065"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/un-appoints-senior-insider-temporary-caretaker-after-deadlock-2026-12-23/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240030.aspx"
         }
       ]
     },
     {
-      "id": "spacex-starship-double-catch",
-      "category": "科技与航天",
+      "id": "china-saudi-defence-meeting",
+      "category": "中国与地区",
       "importance": 3,
-      "title": "星舰首次同任务回收两级，迈向完全复用",
-      "summary": "SpaceX星舰第十六次飞行首次在同一任务中回收助推器和上层飞船：助推器发射后约六分半被发射塔机械臂接住，上层飞船飞行约二十二个半小时、部署二十四颗星链卫星后也被接住。公司称这是轨道级火箭系统首次完整回收，下一步是验证复飞。",
-      "speak": "SpaceX星舰首次在同一次任务里，回收了助推器和上层飞船。这是轨道级火箭首次完整回收，下一步要验证复飞。",
+      "title": "董军会见沙特国防大臣，称中方将为中东和平发挥建设性作用",
+      "summary": "国防部长董军12月24日在北京会见来访的沙特国防大臣哈立德。董军表示，双方应以中沙建立全面战略伙伴关系十周年为契机，推动两军关系提质增效，中方将继续为恢复中东地区和平安宁发挥建设性作用。国家副主席韩正同日也会见了哈立德。",
+      "speak": "国防部长董军今天在北京会见沙特国防大臣哈立德。董军说，中方将继续为恢复中东地区和平安宁，发挥建设性作用。",
       "sources": [
         {
-          "name": "USA Today",
-          "url": "https://www.usatoday.com/story/tech/space/2026/12/22/spacex-starship-holy-grail-rocketry-double-catch-launch/93348489007/"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-calls-stronger-military-ties-saudi-defence-minister-visits-beijing-2026-12-24/"
         },
         {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
-        }
-      ]
-    },
-    {
-      "id": "uruguay-visa-free-china",
-      "category": "中国与出行",
-      "importance": 3,
-      "title": "乌拉圭明年起对中国公民免签，可停留九十天",
-      "summary": "乌拉圭政府宣布，自二零二七年一月一日起，持带电子芯片普通护照、以旅游或商务为目的短期赴乌的中国公民，可经五个指定机场和港口免签入境，最长停留九十天并可申请延长九十天；参加会议、居住、学习或工作仍需提前办签证。",
-      "speak": "乌拉圭宣布，明年一月一日起，中国公民旅游或商务短期入境可以免签，最长停留九十天，还可申请延长九十天。",
-      "sources": [
-        {
-          "name": "乌拉圭政府",
-          "url": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-exime-ciudadanos-chinos-presentar-visa-consular-viajes-turismo"
+          "name": "新华社",
+          "url": "https://english.news.cn/20261224/993d9458e68944fdac44f9fae0e61651/c.html"
         }
       ]
     }
   ],
   "sources": [
-    "AP",
-    "CNN",
-    "Nikkei Asia",
-    "Al Jazeera",
-    "UN News",
-    "USA Today",
-    "Engadget",
-    "乌拉圭政府"
-  ],
-  "audio_file": "news.mp3.b64",
-  "audio_encoding": "base64",
-  "audio_edition": "2026-12-24-morning",
-  "audio_generated_at": "2026-12-24T07:59:54+08:00",
-  "audio_bytes": 725679
+    "Reuters",
+    "中央社",
+    "中国商务部",
+    "The Jerusalem Post",
+    "AFP",
+    "新华社"
+  ]
 }
