@@ -1,132 +1,132 @@
 {
   "schema": 1,
-  "edition_id": "2026-12-24-evening",
-  "generated_at": "2026-12-24T16:57:53+08:00",
-  "expires_at": "2026-12-25T08:00:00+08:00",
+  "edition_id": "2026-12-25-morning",
+  "generated_at": "2026-12-25T06:42:34+08:00",
+  "expires_at": "2026-12-25T17:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "headline": "今晚最值得关注的是中美贸易休战延长六个月、俄乌圣诞停火生效并启动美国监测，以及沙特与胡塞武装的导弹无人机交锋。",
-  "spoken_text": "下午好，这是今天的全球要闻。第一，中美贸易休战再延长六个月。中国商务部今天确认，相关安排将延至二零二七年七月十日。美国财长贝森特说，这能避免给经济带来不必要的干扰。第二，俄乌四十八小时圣诞停火已经生效，计划持续到十二月二十六日。乌克兰官员说，美国已启动监测机制，俄乌双方代表都参与其中。第三，沙特方面说，拦截了胡塞武装一枚弹道导弹和四架无人机，碎片没有造成伤亡。胡塞武装则称袭击了沙特多处能源设施，相关说法仍待独立核实。第四，秘鲁泥石流的死亡人数升至六十一人，仍有六十人失踪。灾害冲毁约两公里公路和十九栋房屋，搜救还在继续。第五，联合国大会批准波拉德出任代理秘书长，任期从明年一月一日到二月二十八日。她将成为联合国八十一年来首位女性领导人。第六，国防部长董军今天在北京会见沙特国防大臣哈立德。董军说，中方将继续为恢复中东地区和平安宁，发挥建设性作用。新闻播报完毕。",
-  "audio_file": "news.mp3.b64",
-  "audio_encoding": "base64",
-  "audio_edition": "2026-12-24-evening",
-  "audio_generated_at": "2026-12-24T16:59:02+08:00",
-  "audio_bytes": 643119,
+  "headline": "今早最值得关注的是特朗普将签署芯片出口管制法案、俄乌圣诞停火大体维持，以及刚果（金）首都洪水造成重大伤亡。",
+  "spoken_text": "早上好，这是今天的全球要闻。第一，特朗普说，将很快签署芯片出口管制法案，不会否决。法案收紧先进人工智能芯片和设备对华出口，中方警告将坚决反制。第二，俄乌圣诞停火大体维持。泽连斯基说没有导弹和大规模无人机袭击，但前线仍有违规。普京称违规轻微。第三，刚果金首都金沙萨洪水已造成一百一十五人死亡，十二人失踪，五千六百多户家庭受影响，并有霍乱风险。第四，伊朗革命卫队称，击毁一架美军死神无人机，并在霍尔木兹海峡击毁一艘美军无人艇。美方暂未确认。第五，中国公布明年八次航天飞行任务，包括神舟二十五号、神舟二十六号、嫦娥七号探月和揽月一号着陆试验。第六，截至十一月底，全国电动汽车充电设施达到二千六百零六点六万个，同比增长百分之三十四点九。新闻播报完毕。",
   "items": [
     {
-      "id": "us-china-trade-truce-extension",
-      "category": "经济与国际",
+      "id": "trump-sign-chip-export-controls",
+      "category": "科技与经济",
       "importance": 5,
-      "title": "中美贸易休战再延长六个月至2027年7月10日",
-      "summary": "中国商务部12月24日确认，中美经贸团队经磋商达成共识，同意将相关经贸安排由2027年1月10日延长至2027年7月10日；美国财长贝森特23日已宣布这一六个月延期。据路透社报道，延期期间关税上限安排维持，中国关键矿产供应继续流向美国。",
-      "speak": "中美贸易休战再延长六个月。中国商务部今天确认，相关安排将延至二零二七年七月十日。美国财长贝森特说，这能避免给经济带来不必要的干扰。",
+      "title": "特朗普称将很快签署芯片出口管制法案，中方警告反制",
+      "summary": "据路透社报道，美国总统特朗普12月24日对全国广播公司新闻说，他将很快签署国会已通过的芯片出口管制法案，不会否决。法案将收紧先进人工智能芯片及芯片制造设备对华出口，并要求企业追踪芯片、防止走私。中国外交部表示反对，并警告如美方推进将采取坚决反制。",
+      "speak": "特朗普说，将很快签署芯片出口管制法案，不会否决。法案收紧先进人工智能芯片和设备对华出口，中方警告将坚决反制。",
       "sources": [
         {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612240142.aspx"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/"
+          "name": "Reuters via WNCY",
+          "url": "https://wncy.com/2026/12/24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports/"
         }
       ]
     },
     {
-      "id": "ukraine-christmas-ceasefire-monitoring",
+      "id": "russia-ukraine-christmas-ceasefire-holding",
       "category": "国际",
       "importance": 5,
-      "title": "俄乌圣诞停火生效，美国启动监测机制",
-      "summary": "俄乌四十八小时圣诞停火已于莫斯科时间12月24日零时一分生效，计划持续至12月26日零时一分。据路透社报道，乌克兰谈判代表阿拉哈米亚称，美国已启动停火监测机制，机制设在美国欧洲司令部内，并包括乌克兰和俄罗斯代表。停火生效前，俄军大规模袭击乌克兰多地。",
-      "speak": "俄乌四十八小时圣诞停火已经生效，计划持续到十二月二十六日。乌克兰官员说，美国已启动监测机制，俄乌双方代表都参与其中。",
+      "title": "俄乌圣诞停火大体维持，双方互指前线违规",
+      "summary": "俄乌四十八小时圣诞停火进入第二天。乌克兰总统泽连斯基说，未记录到俄方导弹袭击、航空炸弹或大规模无人机攻击，但前线仍有无人机、炮火和轻武器违规并造成死伤；俄罗斯总统普京称违规轻微、停火大体得到遵守。双方说法尚无法独立核实，泽连斯基提议把停火不间断延长到一月七日。",
+      "speak": "俄乌圣诞停火大体维持。泽连斯基说没有导弹和大规模无人机袭击，但前线仍有违规。普京称违规轻微。",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
         },
         {
-          "name": "The Jerusalem Post",
-          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919198"
+          "name": "The Hindu via AP",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece"
         }
       ]
     },
     {
-      "id": "houthi-saudi-missile-drones",
-      "category": "国际",
-      "importance": 5,
-      "title": "沙特称拦截胡塞导弹和无人机，胡塞称袭击能源设施",
-      "summary": "据路透社报道，沙特领导的联军12月24日称，拦截并摧毁一枚飞向沙特东部石油产区的弹道导弹，碎片未造成伤亡；此前还拦截了四架飞向利雅得地区的无人机。胡塞武装则称袭击了利雅得的发电站和炼油厂，以及延布炼油厂的蒸馏塔，相关说法尚未获独立核实。",
-      "speak": "沙特方面说，拦截了胡塞武装一枚弹道导弹和四架无人机，碎片没有造成伤亡。胡塞武装则称袭击了沙特多处能源设施，相关说法仍待独立核实。",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
-        },
-        {
-          "name": "TBS News via Reuters",
-          "url": "https://www.tbsnews.net/world/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-1641791"
-        }
-      ]
-    },
-    {
-      "id": "peru-mudslide-toll-61",
+      "id": "congo-kinshasa-floods-115",
       "category": "灾害",
-      "importance": 4,
-      "title": "秘鲁泥石流死亡人数升至61人，仍有60人失踪",
-      "summary": "据法新社援引秘鲁民防部门报告，秘鲁东南部圣加班地区周一发生的泥石流已确认六十一人死亡、六十人失踪，死亡人数由此前的五十四人上升。灾害冲毁约两公里公路和十九栋房屋，搜救仍在继续，当地降雨与厄尔尼诺现象有关。",
-      "speak": "秘鲁泥石流的死亡人数升至六十一人，仍有六十人失踪。灾害冲毁约两公里公路和十九栋房屋，搜救还在继续。",
+      "importance": 5,
+      "title": "刚果（金）首都洪水已致115人死亡、12人失踪",
+      "summary": "据路透社援引刚果（金）卫生部报告，首都金沙萨本周暴雨洪水已造成一百一十五人死亡，其中八十一人死于周三和周四，另有十二人失踪，五千六百多户家庭受影响。美联社报道，墙体倒塌、山体滑坡和河水漫溢是主要致死原因，卫生部门警告霍乱风险上升。",
+      "speak": "刚果金首都金沙萨洪水已造成一百一十五人死亡，十二人失踪，五千六百多户家庭受影响，并有霍乱风险。",
       "sources": [
         {
-          "name": "AFP via The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/"
         },
         {
-          "name": "AFP via ABS-CBN",
-          "url": "https://www.abs-cbn.com/news/world/2026/12/24/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino-1515"
+          "name": "AP via CSI",
+          "url": "https://www.csi.com/news/world/story/0001/20261224/91d8e043e8760a68902b659ddaf03b6e"
         }
       ]
     },
     {
-      "id": "un-interim-secretary-general-pollard",
+      "id": "iran-claims-us-drones-destroyed",
       "category": "国际",
       "importance": 4,
-      "title": "波拉德将任联合国代理秘书长，为首位女性领导人",
-      "summary": "因安理会未能选出新任秘书长，联合国大会12月23日批准圭亚那籍资深官员凯瑟琳·波拉德出任代理秘书长，任期为2027年1月1日至2月28日。现任秘书长古特雷斯将于12月31日卸任。波拉德将成为联合国成立八十一年来首位女性领导人，但按约定不能竞逐正式秘书长职位。",
-      "speak": "联合国大会批准波拉德出任代理秘书长，任期从明年一月一日到二月二十八日。她将成为联合国八十一年来首位女性领导人。",
+      "title": "伊朗称击毁美军无人机和霍尔木兹海峡无人艇",
+      "summary": "新华社援引伊朗伊斯兰革命卫队声明报道，革命卫队12月24日称在伊朗南部贾斯克以南击毁一架美军MQ-9型死神无人机，并在霍尔木兹海峡击毁一艘美军无人水面艇。伊朗方面称这是其击毁或缴获的第四艘美军无人艇；美方暂未在报道中确认。",
+      "speak": "伊朗革命卫队称，击毁一架美军死神无人机，并在霍尔木兹海峡击毁一艘美军无人艇。美方暂未确认。",
       "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/un-appoints-senior-insider-temporary-caretaker-after-deadlock-2026-12-23/"
-        },
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612240030.aspx"
-        }
-      ]
-    },
-    {
-      "id": "china-saudi-defence-meeting",
-      "category": "中国与地区",
-      "importance": 3,
-      "title": "董军会见沙特国防大臣，称中方将为中东和平发挥建设性作用",
-      "summary": "国防部长董军12月24日在北京会见来访的沙特国防大臣哈立德。董军表示，双方应以中沙建立全面战略伙伴关系十周年为契机，推动两军关系提质增效，中方将继续为恢复中东地区和平安宁发挥建设性作用。国家副主席韩正同日也会见了哈立德。",
-      "speak": "国防部长董军今天在北京会见沙特国防大臣哈立德。董军说，中方将继续为恢复中东地区和平安宁，发挥建设性作用。",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/china-calls-stronger-military-ties-saudi-defence-minister-visits-beijing-2026-12-24/"
-        },
         {
           "name": "新华社",
-          "url": "https://english.news.cn/20261224/993d9458e68944fdac44f9fae0e61651/c.html"
+          "url": "https://www.news.cn/world/20261224/27981e4b260b45d594ac5fb2965ed79b/c.html"
+        },
+        {
+          "name": "Dawn via IRNA",
+          "url": "https://www.dawn.com/news/2053475"
+        }
+      ]
+    },
+    {
+      "id": "china-2027-space-missions",
+      "category": "科技与航天",
+      "importance": 4,
+      "title": "中国公布2027年八次飞行任务，含嫦娥七号和揽月一号",
+      "summary": "中国载人航天工程办公室12月24日公布，2027年将组织实施神舟二十五号、神舟二十六号、天舟十一号、梦舟一号、轻舟一号、长征十号技术验证、嫦娥七号和揽月一号等八次任务。嫦娥七号将探测月球南极，揽月一号将开展月面着陆和起飞试验。",
+      "speak": "中国公布明年八次航天飞行任务，包括神舟二十五号、神舟二十六号、嫦娥七号探月和揽月一号着陆试验。",
+      "sources": [
+        {
+          "name": "中国日报网 via 中新网",
+          "url": "https://cn.chinadaily.com.cn/a/202612/24/WS6b2d1b16e4b0e14252fd31fa.html"
+        },
+        {
+          "name": "新京报 via 央视新闻",
+          "url": "https://m.bjnews.com.cn/detail/1798101958129890.html"
+        }
+      ]
+    },
+    {
+      "id": "china-ev-charging-26-million",
+      "category": "新能源汽车",
+      "importance": 3,
+      "title": "全国电动汽车充电设施超2600万个",
+      "summary": "国家能源局数据显示，截至2026年11月底，全国电动汽车充电基础设施总数达到二千六百零六点六万个，同比增长百分之三十四点九。其中公共充电设施五百三十四点一万个，私人充电设施二千零七十二点五万个。",
+      "speak": "截至十一月底，全国电动汽车充电设施达到二千六百零六点六万个，同比增长百分之三十四点九。",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7089533.htm"
+        },
+        {
+          "name": "央视网",
+          "url": "https://tv.cctv.com/2026/12/24/VIDEkdrHlQsZHX4in63Mvc2j261224.shtml"
         }
       ]
     }
   ],
   "sources": [
     "Reuters",
-    "中央社",
-    "中国商务部",
-    "The Jerusalem Post",
-    "AFP",
-    "新华社"
-  ]
+    "Al Jazeera",
+    "AP",
+    "新华社",
+    "中国载人航天工程办公室",
+    "国家能源局"
+  ],
+  "audio_file": "news.mp3.b64",
+  "audio_encoding": "base64",
+  "audio_edition": "2026-12-25-morning",
+  "audio_generated_at": "2026-12-25T07:40:07+08:00",
+  "audio_bytes": 552687
 }
