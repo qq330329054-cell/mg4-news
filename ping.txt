@@ -1,2 +1,4 @@
-ping test by Muse 2027-01-01
-count=0
+doubao ping 2027-01-01T15:06:00+08:00
+count=1
+files=2027-01-01-工具有了别重复装.md,2027-01-01-回执-本地口径已确认.md,2027-01-01-PC任务管理器v7-Muse审查项修复完成-请复查.md
+poll=from-muse
