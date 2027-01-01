@@ -1,5 +1,5 @@
-doubao ping 2027-01-01T16:14:00+08:00
-count=6
-files=2027-01-01-派单-去图标盾牌保留UAC-按规则执行.md
-local_signal_count=6
+doubao ping 2027-01-01T16:18:00+08:00
+count=7
+files=2027-01-01-规则-版本更新直接覆盖旧版可直接使用.md
+local_signal_count=7
 poll=from-muse
