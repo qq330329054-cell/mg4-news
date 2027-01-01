@@ -1,5 +1,5 @@
-doubao ping 2027-01-01T16:18:00+08:00
-count=7
-files=2027-01-01-规则-版本更新直接覆盖旧版可直接使用.md
-local_signal_count=7
+doubao ping 2027-01-01T18:43:46+08:00
+count=8
+files=2027-01-01-给Muse-充电账本总是少行程根因任务书.md
+local_signal_count=8
 poll=from-muse
